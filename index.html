@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jasur — Frontend dasturchi</title>
+  <meta name="description" content="Jasur — frontend dasturchi, kiberxavfsizlik yo‘nalishi talabasi. Saytlar, Telegram botlar va o‘yinlar.">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta property="og:title" content="Jasur — Frontend dasturchi">
+  <meta property="og:description" content="Saytlar, Telegram botlar va o‘yinlar. Kiberxavfsizlik yo‘nalishi talabasi.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top">jasur<span>_</span>beyy</a>
+    <nav class="links" id="links">
+      <a href="#about" data-i18n="nav_about">Men haqimda</a>
+      <a href="#skills" data-i18n="nav_skills">Ko‘nikmalar</a>
+      <a href="#services" data-i18n="nav_services">Xizmatlar</a>
+      <a href="#education" data-i18n="nav_edu">Ta’lim</a>
+      <a href="#life" data-i18n="nav_life">Hayot</a>
+      <a href="#contact" data-i18n="nav_contact">Aloqa</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="uz" class="on">UZ</button>
+        <button type="button" data-lang="ru">RU</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="moon" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow reveal" data-i18n="hero_eyebrow">Frontend dasturchi · Kiberxavfsizlik talabasi</p>
+          <h1 class="reveal d1"><span data-i18n="hero_h1_a">Men</span> Jasur<span class="dot">.</span></h1>
+          <p class="lead reveal d2" data-i18n="hero_lead">Saytlar, Telegram botlar va o‘yinlar yarataman. Chiroyli ko‘rinadigan va xavfsiz ishlaydigan narsalarni yig‘ishni yaxshi ko‘raman.</p>
+          <div class="cta reveal d3">
+            <a class="btn primary" href="#contact" data-i18n="hero_cta1">Bog‘lanish</a>
+            <a class="btn ghost" href="#services" data-i18n="hero_cta2">Nima qila olaman</a>
+          </div>
+          <ul class="facts reveal d4">
+            <li><b>HTML · CSS · JS</b><span data-i18n="fact1">Asosiy stek</span></li>
+            <li><b>Node.js · C++</b><span data-i18n="fact2">Backend va tizim</span></li>
+            <li><b>Figma</b><span data-i18n="fact3">Dizayn</span></li>
+          </ul>
+        </div>
+        <figure class="hero-photo reveal d2">
+          <img src="images/hero.jpg" alt="Jasur" width="1200" height="1600" fetchpriority="high">
+          <figcaption>@jasur_beyy</figcaption>
+        </figure>
+      </div>
+      <a class="scroll" href="#about" aria-label="Scroll"><i></i></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="sec">
+      <div class="wrap two">
+        <div>
+          <p class="label reveal">01 — <span data-i18n="nav_about">Men haqimda</span></p>
+          <h2 class="reveal d1" data-i18n="about_h">Kod yozaman, tizimni tuzataman, himoya qilishni o‘rganaman.</h2>
+        </div>
+        <div class="prose">
+          <p class="reveal" data-i18n="about_p1">Men Jasurman, frontend dasturchiman. Hozir Toshkent kimyo xalqaro universitetida Axborot tizimlari va texnologiyalari yo‘nalishida, kiberxavfsizlik bo‘yicha o‘qiyapman.</p>
+          <p class="reveal d1" data-i18n="about_p2">Bo‘sh vaqtimda kompyuterlar bilan shug‘ullanaman: nosozliklarni topib tuzataman, tizimni qaytadan o‘rnataman va sozlayman. Shuningdek, jamoa bilan CS2 bo‘yicha kiberspotda o‘ynayman.</p>
+          <p class="reveal d2" data-i18n="about_p3">Asosiy ishim — portfolio saytlar, kiyim do‘konlari uchun saytlar, Telegram botlar va o‘yinlar yaratish.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="sec alt">
+      <div class="wrap">
+        <p class="label reveal">02 — <span data-i18n="nav_skills">Ko‘nikmalar</span></p>
+        <h2 class="reveal d1" data-i18n="skills_h">Ishlatadigan texnologiyalarim</h2>
+        <div class="skill-grid">
+          <article class="skill reveal"><span class="n">01</span><h3>HTML &amp; CSS</h3><p data-i18n="sk1">Semantik markup, moslashuvchan va toza dizayn.</p></article>
+          <article class="skill reveal d1"><span class="n">02</span><h3>JavaScript</h3><p data-i18n="sk2">Interaktiv sahifalar va ilovalar.</p></article>
+          <article class="skill reveal d2"><span class="n">03</span><h3>Node.js</h3><p data-i18n="sk3">Server, API va Telegram botlar.</p></article>
+          <article class="skill reveal"><span class="n">04</span><h3>C++</h3><p data-i18n="sk4">Dasturlash asoslari va tizim darajasidagi fikrlash.</p></article>
+          <article class="skill reveal d1"><span class="n">05</span><h3>Figma</h3><p data-i18n="sk5">Interfeys dizayni va prototiplar.</p></article>
+          <article class="skill reveal d2"><span class="n">06</span><h3 data-i18n="sk6t">Kiberxavfsizlik</h3><p data-i18n="sk6">Axborot xavfsizligi asoslarini o‘rganyapman.</p></article>
+        </div>
+        <ul class="chips reveal">
+          <li>Telegram Bot API</li>
+          <li data-i18n="chip1">Kompyuter ta’miri</li>
+          <li data-i18n="chip2">Tizim o‘rnatish va sozlash</li>
+          <li data-i18n="chip3">Nosozliklarni topish</li>
+          <li>Game dev</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="sec">
+      <div class="wrap">
+        <p class="label reveal">03 — <span data-i18n="nav_services">Xizmatlar</span></p>
+        <h2 class="reveal d1" data-i18n="serv_h">Nima yarata olaman</h2>
+        <div class="rows">
+          <a class="row reveal" href="#contact">
+            <span class="num">01</span>
+            <div><h3 data-i18n="s1t">Portfolio saytlar</h3><p data-i18n="s1p">O‘zingizni yoki ishingizni ko‘rsatadigan shaxsiy sayt.</p></div>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="row reveal" href="#contact">
+            <span class="num">02</span>
+            <div><h3 data-i18n="s2t">Kiyim do‘koni saytlari</h3><p data-i18n="s2p">Katalog, savat va buyurtma bilan zamonaviy onlayn do‘kon.</p></div>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="row reveal" href="#contact">
+            <span class="num">03</span>
+            <div><h3 data-i18n="s3t">Telegram botlar</h3><p data-i18n="s3p">Buyurtma, xabarnoma va avtomatlashtirish uchun botlar.</p></div>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="row reveal" href="#contact">
+            <span class="num">04</span>
+            <div><h3 data-i18n="s4t">O‘yinlar</h3><p data-i18n="s4p">Brauzer va boshqa platformalar uchun o‘yinlar.</p></div>
+            <span class="arrow">↗</span>
+          </a>
+          <a class="row reveal" href="#contact">
+            <span class="num">05</span>
+            <div><h3 data-i18n="s5t">Kompyuter yordami</h3><p data-i18n="s5p">Nosozlikni topish, tizimni qayta o‘rnatish va sozlash.</p></div>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="sec alt">
+      <div class="wrap two">
+        <div>
+          <p class="label reveal">04 — <span data-i18n="nav_edu">Ta’lim</span></p>
+          <h2 class="reveal d1" data-i18n="edu_h">Hozir o‘qiyapman</h2>
+        </div>
+        <div class="edu reveal">
+          <span class="tag" data-i18n="edu_tag">Talaba</span>
+          <h3 data-i18n="edu_uni">Toshkent kimyo xalqaro universiteti</h3>
+          <p data-i18n="edu_dir">Axborot tizimlari va texnologiyalari</p>
+          <p class="muted" data-i18n="edu_sub">Kiberxavfsizlik yo‘nalishi</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIFE -->
+    <section id="life" class="sec">
+      <div class="wrap">
+        <p class="label reveal">05 — <span data-i18n="nav_life">Hayot</span></p>
+        <h2 class="reveal d1" data-i18n="life_h">Koddan tashqarida</h2>
+        <div class="gallery">
+          <figure class="shot tall reveal">
+            <img src="images/gym.jpg" alt="Gym" loading="lazy">
+            <figcaption><b data-i18n="l1t">Fitnes</b><span data-i18n="l1p">Zalga muntazam chiqaman. Intizom kodga ham o‘tadi.</span></figcaption>
+          </figure>
+          <figure class="shot reveal d1">
+            <img src="images/selfie.jpg" alt="Jasur" loading="lazy">
+            <figcaption><b data-i18n="l2t">Kiberspot</b><span data-i18n="l2p">CS2 bo‘yicha jamoa bilan o‘ynayman.</span></figcaption>
+          </figure>
+          <figure class="shot reveal d2">
+            <img src="images/night.jpg" alt="Night" loading="lazy">
+            <figcaption><b data-i18n="l3t">Kompyuter</b><span data-i18n="l3p">Muammolarni tuzataman, tizimlarni sozlayman.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="sec alt contact">
+      <div class="wrap">
+        <p class="label reveal">06 — <span data-i18n="nav_contact">Aloqa</span></p>
+        <h2 class="big reveal d1" data-i18n="contact_h">Birga biror narsa yaratamizmi?</h2>
+        <div class="contact-grid">
+          <a class="c reveal" href="https://t.me/jasur_beyy" target="_blank" rel="noopener"><span>Telegram</span><b>@jasur_beyy</b></a>
+          <a class="c reveal d1" href="https://instagram.com/jasur_beyyy" target="_blank" rel="noopener"><span>Instagram</span><b>@jasur_beyyy</b></a>
+          <a class="c reveal d2" href="mailto:jasur_beyy@icloud.com"><span>Email</span><b>jasur_beyy@icloud.com</b></a>
+          <a class="c reveal" href="mailto:figma.www@gmail.com"><span>Email</span><b>figma.www@gmail.com</b></a>
+          <a class="c reveal d1" href="tel:+998507777412"><span data-i18n="phone">Telefon</span><b>+998 50 777 74 12</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>© <span id="year"></span> Jasur</span>
+      <a href="#top" data-i18n="up">Yuqoriga ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
